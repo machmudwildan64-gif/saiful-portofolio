@@ -1,0 +1,317 @@
+/* ================= style.css ================= */
+
+:root {
+  --black: #0b0b0b;
+  --dark: #111;
+  --gold: #d4af37;
+}
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--black);
+  color: #ffffff;
+}
+
+/* TEXT */
+.gold-text {
+  color: var(--gold);
+}
+
+/* NAVBAR */
+.premium-nav {
+  background: rgba(0,0,0,0.9);
+  border-bottom: 1px solid var(--gold);
+}
+
+/* HERO */
+.hero-section {
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.hero-img {
+  max-height: 480px;
+  filter: drop-shadow(0 0 25px rgba(212,175,55,0.4));
+}
+
+/* ================= ABOUT : ELITE DESIGN STUDIO ================= */
+
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  #about {
+    padding: 90px 0;
+  }
+
+  #about .section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #ffffff;
+  }
+
+  #about p {
+    text-align: center;
+    margin: 0 auto 20px;
+    color: #fff;
+  }
+
+  #about .btn-gold {
+    display: block;
+    margin: 30px auto 0;
+  }
+}
+/* ================= GLOBAL STYLES ================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a0a0a; /* background gelap */
+  color: #ffffff; /* teks default putih */
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= SECTION DARK ================= */
+.section-dark {
+  padding: 100px 0;
+  background: #0a0a0a; /* gelap */
+  position: relative;
+}
+
+.section-dark .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ================= ROW & COLUMN ================= */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.col-lg-5, .col-lg-7 {
+  box-sizing: border-box;
+  padding: 15px;
+}
+
+.col-lg-5 {
+  flex: 0 0 41.666667%;
+  max-width: 41.666667%;
+}
+
+.col-lg-7 {
+  flex: 0 0 58.333333%;
+  max-width: 58.333333%;
+}
+
+/* ================= IMAGE ================= */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+.premium-border {
+  border: 3px solid #d4af37; /* warna gold */
+  border-radius: 15px;
+  padding: 5px;
+}
+
+/* ================= TITLES ================= */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.gold-text {
+  color: #d4af37; /* warna gold */
+}
+
+/* ================= TEXT ================= */
+.text-muted {
+  color: #ffffff; /* teks putih */
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-gold {
+  background-color: #d4af37; /* gold */
+  color: #0a0a0a; /* teks gelap di atas gold */
+}
+
+.btn-gold:hover {
+  background-color: #b9972f;
+  color: #ffffff;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  #about {
+    padding: 90px 0;
+  }
+
+  #about .section-title {
+    text-align: center;
+    font-size: 34px;
+  }
+
+  #about p {
+    text-align: center;
+    margin: 0 auto 20px;
+  }
+
+  #about .btn-gold {
+    display: block;
+    margin: 30px auto 0;
+  }
+}
+
+
+/* SECTION */
+.section-dark {
+  padding: 100px 0;
+  background: var(--dark);
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.btn-gold {
+  background: var(--gold);
+  color: #000;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background: #b8962e;
+  color: #000;
+}
+
+/* CARD */
+.service-card {
+  background: #000;
+  border: 1px solid var(--gold);
+  padding: 30px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card i {
+  font-size: 40px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+/* SKILLS */
+.skill-card {
+  background: #000;
+  border: 1px solid var(--gold);
+  padding: 25px;
+}
+
+.progress {
+  height: 20px;
+  background: #222;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: var(--gold);
+  color: #000;
+  font-size: 12px;
+}
+
+/* FOOTER */
+.footer-dark {
+  background: #000;
+  padding: 50px 0;
+}
+
+.social-icons a {
+  color: var(--gold);
+  margin: 0 10px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-img {
+    max-height: 300px;
+  }
+}
+.service-card {
+  background: #0d0d0d;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 25px;
+  transition: all 0.4s ease;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+}
+
+.service-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.service-card:hover .service-img {
+  transform: scale(1.08);
+}
+
+.service-card i {
+  font-size: 28px;
+  color: #d4af37;
+  margin-top: 18px;
+}
+
+.service-card h5 {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #bfbfbf;
+  padding: 0 15px;
+}
